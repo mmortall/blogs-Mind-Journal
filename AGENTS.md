@@ -3,8 +3,10 @@ See `CLAUDE.md`, `docs/wiki/index.md`, and `llm-wiki/index.md`.
 <!-- AI-WORK-CONTEXT:START -->
 ## Kaneo channel rule
 
-Always use `https://kaneo.polyquantlabs.xyz/kaneo/api`. Bundled REST client
-needs Python 3.11+ and machine credentials, not local Kaneo or central checkout.
+Always use `https://kaneo.polyquantlabs.xyz/kaneo/api`. Shared REST client runs
+from the central all-knowledge-platform checkout (`KNOWLEDGE_ROOT_PLATFORM`,
+default `C:\Projects\all-knowledge-platform`) and needs Python 3.11+ and machine credentials,
+not local Kaneo.
 Run wrapper before declaring tracker unavailable; classify missing credentials
 as authentication configuration failure.
 

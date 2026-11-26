@@ -26,8 +26,9 @@ The project was created and read back from configured content workspace on
 
 Use `https://kaneo.polyquantlabs.xyz/kaneo/api` on every machine.
 Do not discover localhost, Docker, MCP, or another server.
-`manage.ps1` uses bundled standard-library client in `.ai/kaneo/runtime`.
-Central checkout is not required for Kaneo. Python 3.11+ is required;
+`manage.ps1` runs the shared standard-library client from the central
+all-knowledge-platform checkout (`KNOWLEDGE_ROOT_PLATFORM`, default
+`C:\Projects\all-knowledge-platform`); repositories hold no client copy. Python 3.11+ is required;
 set `KANEO_PYTHON` when automatic interpreter selection is unsuitable.
 Set `KANEO_API_KEY`, `CF_ACCESS_CLIENT_ID`, and `CF_ACCESS_CLIENT_SECRET`
 in machine/user/process environment. Missing credentials are authentication

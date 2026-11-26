@@ -1,0 +1,4 @@
+config.json text eol=lf
+manage.ps1 text eol=lf
+runtime-manifest.json text eol=lf
+.gitattributes text eol=lf
